@@ -1,1 +1,266 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+    --clr-primary: #1cc29f;
+    --clr-primary-dark: #099a7b;
+    --clr-mint: #ace4d6;
+    --clr-light-grey: #e1e1e1;
+    --clr-grey: #b0b0b0;
+    --clr-dark-gray: #4a4a4a;
+    --clr-purple: #5145DC;
+    --clr-blue: #285bc9;
+    --clr-orange: #E07A5F;
+    --clr-orange-bright: #F67240;
+
+    --clr-teal: #1caf9a;
+    --clr-teal-dark: #1a9e8a;
+    --clr-blue-gray: #364150;
+    --clr-dark-cyan-green: #2a5b61;
+    --clr-bittersweet-shimmer: #e45257;
+}
+
+/* Button */
+.btn-primary {
+    --bs-btn-bg: var(--clr-teal) !important;
+    --bs-btn-border-color: var(--clr-teal) !important;
+    --bs-btn-hover-bg: var(--clr-teal-dark) !important;
+    --bs-btn-hover-border-color: var(--clr-teal-dark) !important;
+    --bs-btn-focus-shadow-rgb: 49, 132, 253;
+    --bs-btn-active-bg: var(--clr-teal-dark) !important;
+    --bs-btn-active-border-color: var(--clr-teal-dark) !important;
+    font-weight: 500;
+    border-radius: 0;
+    border: none;
+}
+
+.btn-secondary {
+    --bs-btn-color: var(--clr-primary) !important;
+    --bs-btn-bg: #ffffff !important;
+    --bs-btn-border-color: var(--clr-primary) !important;
+    --bs-btn-hover-color: var(--clr-primary-dark) !important;
+    --bs-btn-hover-bg: var(--clr-light-grey) !important;
+    --bs-btn-hover-border-color: var(--clr-primary-dark) !important;
+    --bs-btn-focus-shadow-rgb: 49, 132, 253;
+    --bs-btn-active-color: var(--clr-primary-dark) !important;
+    --bs-btn-active-bg: var(--clr-light-grey) !important;
+    --bs-btn-active-border-color: var(--clr-primary-dark) !important;
+    font-weight: 500;
+    border-radius: 0;
+}
+
+.btn-danger {
+    font-weight: 500;
+    border-radius: 0;
+}
+
+.btn-navbar,
+.btn-navbar:hover {
+    background: #ffffff;
+    border-radius: 20px;
+    color: darkslategray;
+}
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: none;
+}
+
+.settleUpBtn {
+    background-color: var(--clr-orange) !important;
+}
+
+body .text-primary {
+    color: var(--clr-primary-dark) !important;
+}
+
+.text-secondary {
+    color: var(--clr-primary) !important;
+}
+
+.text-danger {
+    color: var(--clr-bittersweet-shimmer) !important;
+}
+
+.text-purple {
+    color: var(--clr-purple);
+}
+
+.text-blue {
+    color: var(--clr-blue);
+}
+
+.text-orange {
+    color: var(--clr-orange);
+}
+
+.bg-primary {
+    background-color: var(--clr-primary) !important;
+}
+
+.bg-primary-subtle {
+    background-color: var(--clr-mint) !important;
+}
+
+.bg-secondary {
+    background-color: var(--clr-grey) !important;
+}
+
+.bg-secondary-subtle {
+    background-color: var(--clr-light-grey) !important;
+}
+
+.bg-blue-grey {
+    background-color: var(--clr-blue-gray) !important;
+}
+
+.bg-orange {
+    background-color: var(--clr-orange) !important;
+}
+
+.bg-orange-bright {
+    background-color: var(--clr-orange-bright) !important;
+}
+
+.bg-charcoal {
+    background-color: #373B3F;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+textarea {
+    resize: none;
+}
+
+.table-striped>tbody>tr:nth-of-type(odd)>* {
+    --bs-table-bg-type: #0000000c;
+}
+
+th,
+td {
+    vertical-align: middle;
+    max-width: 300px !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Toastr */
+#toast-container>div {
+    margin: 6px !important;
+}
+
+/* Tool Tip */
+.tooltip-inner {
+    background-color: #2e2e2e;
+    color: #ffffff;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 5px 10px;
+}
+
+.tooltip .tooltip-arrow {
+    display: none;
+}
+
+.w-40 {
+    width: 40% !important;
+}
+
+.w-30 {
+    width: 30% !important;
+}
+
+.w-125px {
+    width: 125px !important;
+}
+
+.h-50px {
+    height: 50px !important;
+}
+
+.img-20px {
+    width: 20px;
+    height: 20px;
+}
+
+.img-25px {
+    width: 25px;
+    height: 25px;
+}
+
+.img-30px {
+    width: 30px;
+    height: 30px;
+}
+
+.img-35px {
+    width: 35px;
+    height: 35px;
+}
+
+.img-40px {
+    width: 40px;
+    height: 40px;
+}
+
+.img-50px {
+    width: 50px;
+    height: 50px;
+}
+
+.img-70px {
+    width: 70px;
+    height: 70px;
+}
+
+/* Global */
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: var(--clr-grey) !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+.custom-form-floating>.form-control {
+  min-height: unset;
+  height: 50px !important;
+}
+
+.custom-form-floating>.form-control:not(:placeholder-shown)~label {
+  padding: 12px 9px !important;
+}
+
+input[type="checkbox"],
+label {
+  cursor: pointer;
+}
+
+.float-icon{
+  background-color: white;
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  height: 35px;
+  width: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-right-radius: 0.375rem;
+  border-bottom-right-radius: 0.375rem;
+  padding-top: 2px;
+}
+
+/* validation message */
+.validation{
+  color: red;
+}

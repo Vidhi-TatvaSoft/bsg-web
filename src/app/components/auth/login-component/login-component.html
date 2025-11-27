@@ -1,0 +1,76 @@
+<body id="loginLayoutBody">
+  <!--- Loading Spinner--->
+  <div id="loader">
+    <div class="sk-circle">
+      <div class="sk-circle1 sk-child"></div>
+      <div class="sk-circle2 sk-child"></div>
+      <div class="sk-circle3 sk-child"></div>
+      <div class="sk-circle4 sk-child"></div>
+      <div class="sk-circle5 sk-child"></div>
+      <div class="sk-circle6 sk-child"></div>
+      <div class="sk-circle7 sk-child"></div>
+      <div class="sk-circle8 sk-child"></div>
+      <div class="sk-circle9 sk-child"></div>
+      <div class="sk-circle10 sk-child"></div>
+      <div class="sk-circle11 sk-child"></div>
+      <div class="sk-circle12 sk-child"></div>
+    </div>
+  </div>
+  <div class="container-fluid px-0">
+    <main role="main" class="">
+      <div>
+        <div class="d-flex flex-column align-items-center vh-100">
+          <div class="p-4 p-md-5 rounded-4 bg-white shadow" id="loginFormOuter">
+            <div class="d-flex justify-content-center">
+
+            </div>
+
+            <!-- Login -->
+            <form #loginForm="ngForm" (ngSubmit)="onSubmit(loginForm)" class="loaderForm" id="login-form" novalidate>
+              <!-- Email -->
+              <div class="mt-4 rounded-2 position-relative">
+                <input name="email" [(ngModel)]="login.email" #email="ngModel"
+                  class="form-control border-secondary-subtle" id="login-email" name="emailAddress" placeholder="Email"
+                  autocomplete="username" required pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
+                <span class="float-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </span>
+                <div *ngIf="email?.hasError('required') && email?.touched" class="validation">Email is Required.</div>
+                <div *ngIf="email?.hasError('pattern') && email?.touched" class="validation">Enter valid email.</div>
+              </div>
+
+              <!-- Password -->
+              <div class="mt-4 rounded-2 position-relative">
+                <input type="password" id="login-password" name="password" class="form-control border-secondary-subtle"
+                  name="password" [(ngModel)]="login.password" #password="ngModel" placeholder="Password"
+                  autocomplete="current-password" required>
+                <span class="float-icon">
+                  <i class="bi bi-eye-slash-fill" onclick="togglePasswordVisibility(this)"></i>
+                </span>
+                <div *ngIf="password?.hasError('required') && password?.touched" class="validation">Password is
+                  Required.</div>
+              </div>
+
+              <!-- Remember me -->
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="mb-3 form-check mt-3">
+                  <input id="login-remember-me" type="checkbox" class="form-check-input border-dark">
+                  <label for="login-remember-me" class="form-check-label">Remember me</label>
+                </div>
+
+                <a class="text-primary link-underline-light fw-semibold">Forgot password</a>
+              </div>
+
+              <div class="d-flex flex-column justify-content-center align-items-center gap-3">
+                <app-reusable-button btnClass="btn btn-primary w-100 shadow rounded-2" label="Login" type="submit"></app-reusable-button>
+
+                <button type="submit" class="btn btn-primary w-100 shadow rounded-2">Login</button>
+
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>

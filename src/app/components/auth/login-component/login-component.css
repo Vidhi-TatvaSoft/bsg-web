@@ -1,0 +1,48 @@
+#loginLayoutBody {
+  background-color: #c0c0c0 !important;
+  background-image: url("../../../../assets/images/facets.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#loginFormOuter {
+  width: 500px;
+  margin: auto;
+}
+
+#registerFormOuter {
+  width: 600px;
+}
+
+input[type="checkbox"]:checked,
+input[type="checkbox"]:indeterminate {
+  border-color: var(--clr-primary) !important;
+  background-color: var(--clr-primary) !important;
+  box-shadow: none;
+}
+
+.form-control:focus,
+input[type="checkbox"],
+select,
+button {
+  box-shadow: none !important;
+}
+
+input,
+select,
+textarea {
+  border-radius: 0;
+  border-color: #c4c8cb !important;
+}
+
+
+@media (max-width: 576px) {
+  #loginFormOuter {
+      width: 300px;
+      margin-top: 250px;
+  }
+
+  #registerFormOuter {
+      width: 300px;
+  }
+}
